@@ -4111,7 +4111,7 @@ fieldset {
 }
 
 .invalid-feedback {
-    text-align: end;
+    /* text-align: end; */
 }
 
 textarea {
